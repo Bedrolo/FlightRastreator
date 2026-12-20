@@ -1,0 +1,38 @@
+name: Rastrear Vuelos a Japon
+
+on:
+  schedule:
+    # Se ejecuta todos los días a las 08:00 UTC (09:00 en España)
+    - cron: '0 8 * * *'
+  workflow_dispatch: # Permite lanzarlo a mano cuando quieras desde el móvil
+
+permissions:
+  contents: write
+
+jobs:
+  rastrear:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar código
+        uses: actions/checkout@v4
+
+      - name: Instalar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependencias
+        run: pip install requests
+
+      - name: Ejecutar rastreador
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: python FlightRastreator.py
+
+      - name: Guardar cambios (index.html e historico.json)
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add index.html historico.json
+          git commit -m "Actualización diaria de vuelos" || echo "Sin cambios"
+          git push
