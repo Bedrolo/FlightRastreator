@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rastreador Vuelos Japón</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: #0f172a;
+            color: #f8fafc;
+            margin: 0;
+            padding: 16px;
+        }
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 1.4rem;
+            margin-bottom: 4px;
+            text-align: center;
+        }
+        .subtitle {
+            text-align: center;
+            color: #94a3b8;
+            font-size: 0.85rem;
+            margin-bottom: 20px;
+        }
+        .card {
+            background: #1e293b;
+            border-radius: 12px;
+            padding: 14px 16px;
+            margin-bottom: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        .destino {
+            font-weight: 700;
+            font-size: 1.05rem;
+            color: #38bdf8;
+        }
+        .precio {
+            font-weight: 800;
+            font-size: 1.25rem;
+            color: #f8fafc;
+        }
+        .fechas {
+            font-size: 0.9rem;
+            color: #cbd5e1;
+            margin-bottom: 8px;
+        }
+        .meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+        .minimo {
+            margin-top: 8px;
+            font-size: 0.78rem;
+            color: #64748b;
+            border-top: 1px solid #334155;
+            padding-top: 6px;
+        }
+        .badge {
+            padding: 3px 8px;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.78rem;
+        }
+        .bajada { background: #064e3b; color: #34d399; }
+        .subida { background: #7f1d1d; color: #f87171; }
+        .igual  { background: #334155; color: #cbd5e1; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🇯🇵 Vuelos a Japón (21 días)</h1>
+        <div class="subtitle">Mayo 2027 desde BCN · Actualizado: 20/12/2026 13:47</div>
+        
+        <div class="card">
+            <div class="card-header">
+                <span class="destino">Osaka (Kansai) (KIX)</span>
+                <span class="precio">690 €</span>
+            </div>
+            <div class="card-body">
+                <div class="fechas">📅 2027-05-29 → 2027-06-19</div>
+                <div class="meta">
+                    <span>✈️ Air France</span>
+                    <span class="badge igual">Nuevo</span>
+                </div>
+                <div class="minimo">Mínimo registrado: 690 €</div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <span class="destino">Tokio (Narita) (NRT)</span>
+                <span class="precio">758 €</span>
+            </div>
+            <div class="card-body">
+                <div class="fechas">📅 2027-05-01 → 2027-05-22</div>
+                <div class="meta">
+                    <span>✈️ Shenzhen</span>
+                    <span class="badge igual">Nuevo</span>
+                </div>
+                <div class="minimo">Mínimo registrado: 758 €</div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <span class="destino">Tokio (Narita) (NRT)</span>
+                <span class="precio">758 €</span>
+            </div>
+            <div class="card-body">
+                <div class="fechas">📅 2027-05-22 → 2027-06-12</div>
+                <div class="meta">
+                    <span>✈️ Shenzhen</span>
+                    <span class="badge igual">Nuevo</span>
+                </div>
+                <div class="minimo">Mínimo registrado: 758 €</div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <span class="destino">Osaka (Kansai) (KIX)</span>
+                <span class="precio">761 €</span>
+            </div>
+            <div class="card-body">
+                <div class="fechas">📅 2027-05-15 → 2027-06-05</div>
+                <div class="meta">
+                    <span>✈️ Shenzhen</span>
+                    <span class="badge igual">Nuevo</span>
+                </div>
+                <div class="minimo">Mínimo registrado: 761 €</div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <span class="destino">Osaka (Kansai) (KIX)</span>
+                <span class="precio">796 €</span>
+            </div>
+            <div class="card-body">
+                <div class="fechas">📅 2027-05-08 → 2027-05-29</div>
+                <div class="meta">
+                    <span>✈️ Shenzhen</span>
+                    <span class="badge igual">Nuevo</span>
+                </div>
+                <div class="minimo">Mínimo registrado: 796 €</div>
+            </div>
+        </div>
+        
+    </div>
+</body>
+</html>

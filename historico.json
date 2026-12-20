@@ -1,0 +1,42 @@
+{
+  "2027-05-29_2027-06-19": [
+    {
+      "fecha_consulta": "2026-12-20",
+      "precio": 690,
+      "destino": "KIX",
+      "aerolinea": "Air France"
+    }
+  ],
+  "2027-05-01_2027-05-22": [
+    {
+      "fecha_consulta": "2026-12-20",
+      "precio": 758,
+      "destino": "NRT",
+      "aerolinea": "Shenzhen"
+    }
+  ],
+  "2027-05-22_2027-06-12": [
+    {
+      "fecha_consulta": "2026-12-20",
+      "precio": 758,
+      "destino": "NRT",
+      "aerolinea": "Shenzhen"
+    }
+  ],
+  "2027-05-15_2027-06-05": [
+    {
+      "fecha_consulta": "2026-12-20",
+      "precio": 761,
+      "destino": "KIX",
+      "aerolinea": "Shenzhen"
+    }
+  ],
+  "2027-05-08_2027-05-29": [
+    {
+      "fecha_consulta": "2026-12-20",
+      "precio": 796,
+      "destino": "KIX",
+      "aerolinea": "Shenzhen"
+    }
+  ]
+}
