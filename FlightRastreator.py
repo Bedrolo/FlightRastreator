@@ -70,3 +70,6 @@ def buscar_japon_flexible(origen, año, meses, duracion_dias, pasos=10):
 
 def cargar_historico():
     if os.path.exists(ARCHIVO_HISTORICO):
+        with open(ARCHIVO_HISTORICO, "r", encoding="utf-8") as f:
+            return json.load(f)
+    return {}
