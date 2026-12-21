@@ -19,6 +19,12 @@
       "precio": 758,
       "destino": "NRT",
       "aerolinea": "Shenzhen"
+    },
+    {
+      "fecha_consulta": "2026-12-21",
+      "precio": 758,
+      "destino": "NRT",
+      "aerolinea": "Shenzhen"
     }
   ],
   "2027-05-22_2027-06-12": [
@@ -51,6 +57,12 @@
       "precio": 746,
       "destino": "NRT",
       "aerolinea": "Etihad"
+    },
+    {
+      "fecha_consulta": "2026-12-21",
+      "precio": 746,
+      "destino": "NRT",
+      "aerolinea": "Etihad"
     }
   ],
   "2027-05-31_2027-06-21": [
@@ -59,11 +71,23 @@
       "precio": 751,
       "destino": "NRT",
       "aerolinea": "Qatar Airways"
+    },
+    {
+      "fecha_consulta": "2026-12-21",
+      "precio": 759,
+      "destino": "NRT",
+      "aerolinea": "Qatar Airways"
     }
   ],
   "2027-05-21_2027-06-11": [
     {
       "fecha_consulta": "2026-12-20",
+      "precio": 822,
+      "destino": "NRT",
+      "aerolinea": "Qatar Airways"
+    },
+    {
+      "fecha_consulta": "2026-12-21",
       "precio": 822,
       "destino": "NRT",
       "aerolinea": "Qatar Airways"
@@ -75,6 +99,12 @@
       "precio": 904,
       "destino": "OKA",
       "aerolinea": "Etihad"
+    },
+    {
+      "fecha_consulta": "2026-12-21",
+      "precio": 904,
+      "destino": "OKA",
+      "aerolinea": "Etihad"
     }
   ],
   "2027-05-11_2027-06-01": [
@@ -83,11 +113,23 @@
       "precio": 913,
       "destino": "NGO",
       "aerolinea": "Austrian"
+    },
+    {
+      "fecha_consulta": "2026-12-21",
+      "precio": 913,
+      "destino": "NGO",
+      "aerolinea": "Austrian"
     }
   ],
   "2027-04-01_2027-04-22": [
     {
       "fecha_consulta": "2026-12-20",
+      "precio": 1114,
+      "destino": "NGO",
+      "aerolinea": "Lufthansa"
+    },
+    {
+      "fecha_consulta": "2026-12-21",
       "precio": 1114,
       "destino": "NGO",
       "aerolinea": "Lufthansa"
