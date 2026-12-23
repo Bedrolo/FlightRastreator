@@ -31,6 +31,12 @@
       "precio": 758,
       "destino": "NRT",
       "aerolinea": "Shenzhen"
+    },
+    {
+      "fecha_consulta": "2026-12-23",
+      "precio": 758,
+      "destino": "NRT",
+      "aerolinea": "Shenzhen"
     }
   ],
   "2027-05-22_2027-06-12": [
@@ -75,6 +81,12 @@
       "precio": 747,
       "destino": "NRT",
       "aerolinea": "Etihad"
+    },
+    {
+      "fecha_consulta": "2026-12-23",
+      "precio": 676,
+      "destino": "NRT",
+      "aerolinea": "KLM"
     }
   ],
   "2027-05-31_2027-06-21": [
@@ -95,6 +107,12 @@
       "precio": 762,
       "destino": "NRT",
       "aerolinea": "Qatar Airways"
+    },
+    {
+      "fecha_consulta": "2026-12-23",
+      "precio": 746,
+      "destino": "NRT",
+      "aerolinea": "Etihad"
     }
   ],
   "2027-05-21_2027-06-11": [
@@ -112,6 +130,12 @@
     },
     {
       "fecha_consulta": "2026-12-22",
+      "precio": 825,
+      "destino": "NRT",
+      "aerolinea": "Qatar Airways"
+    },
+    {
+      "fecha_consulta": "2026-12-23",
       "precio": 825,
       "destino": "NRT",
       "aerolinea": "Qatar Airways"
@@ -135,6 +159,12 @@
       "precio": 906,
       "destino": "OKA",
       "aerolinea": "Etihad"
+    },
+    {
+      "fecha_consulta": "2026-12-23",
+      "precio": 1016,
+      "destino": "CTS",
+      "aerolinea": "Lufthansa"
     }
   ],
   "2027-05-11_2027-06-01": [
@@ -155,6 +185,12 @@
       "precio": 834,
       "destino": "NRT",
       "aerolinea": "China Eastern"
+    },
+    {
+      "fecha_consulta": "2026-12-23",
+      "precio": 913,
+      "destino": "NGO",
+      "aerolinea": "Austrian"
     }
   ],
   "2027-04-01_2027-04-22": [
@@ -174,6 +210,12 @@
       "fecha_consulta": "2026-12-22",
       "precio": 920,
       "destino": "KIX",
+      "aerolinea": "China Eastern"
+    },
+    {
+      "fecha_consulta": "2026-12-23",
+      "precio": 973,
+      "destino": "FUK",
       "aerolinea": "China Eastern"
     }
   ]
