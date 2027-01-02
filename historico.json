@@ -91,6 +91,12 @@
       "precio": 759,
       "destino": "NRT",
       "aerolinea": "Shenzhen"
+    },
+    {
+      "fecha_consulta": "2027-01-02",
+      "precio": 759,
+      "destino": "NRT",
+      "aerolinea": "Shenzhen"
     }
   ],
   "2027-05-22_2027-06-12": [
@@ -195,6 +201,12 @@
       "precio": 741,
       "destino": "NRT",
       "aerolinea": "China Eastern"
+    },
+    {
+      "fecha_consulta": "2027-01-02",
+      "precio": 676,
+      "destino": "NRT",
+      "aerolinea": "KLM"
     }
   ],
   "2027-05-31_2027-06-21": [
@@ -273,6 +285,12 @@
     {
       "fecha_consulta": "2027-01-01",
       "precio": 739,
+      "destino": "KIX",
+      "aerolinea": "KLM"
+    },
+    {
+      "fecha_consulta": "2027-01-02",
+      "precio": 720,
       "destino": "KIX",
       "aerolinea": "KLM"
     }
@@ -355,6 +373,12 @@
       "precio": 904,
       "destino": "KIX",
       "aerolinea": "KLM"
+    },
+    {
+      "fecha_consulta": "2027-01-02",
+      "precio": 860,
+      "destino": "KIX",
+      "aerolinea": "China Eastern"
     }
   ],
   "2027-04-11_2027-05-02": [
@@ -432,6 +456,12 @@
     },
     {
       "fecha_consulta": "2027-01-01",
+      "precio": 1003,
+      "destino": "NRT",
+      "aerolinea": "Turkish Airlines"
+    },
+    {
+      "fecha_consulta": "2027-01-02",
       "precio": 1003,
       "destino": "NRT",
       "aerolinea": "Turkish Airlines"
@@ -515,6 +545,12 @@
       "precio": 863,
       "destino": "KIX",
       "aerolinea": "Air China"
+    },
+    {
+      "fecha_consulta": "2027-01-02",
+      "precio": 859,
+      "destino": "KIX",
+      "aerolinea": "Air China"
     }
   ],
   "2027-04-01_2027-04-22": [
@@ -595,6 +631,12 @@
       "precio": 911,
       "destino": "FUK",
       "aerolinea": "Air France"
+    },
+    {
+      "fecha_consulta": "2027-01-02",
+      "precio": 1071,
+      "destino": "NRT",
+      "aerolinea": "Cathay Pacific"
     }
   ]
 }
